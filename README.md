@@ -25,3 +25,11 @@ A pure-hardware **6-digit electronic lottery machine** designed and simulated in
                                                       │                                      │
                         [Q3 NPN ──► BUZ1 Buzzer] ◄────┘                                      ▼
                     [6× 74LS90 BCD Counters] ──► [6× 7447 Decoders] ──► [42× 220 Ω] ──► [6× 7-Segment LEDs]
+
+```
+## 👤 Author
+**Kenneth T. Parungao**  
+- **Institution:** Southern Leyte State University  
+- **Program:** Bachelor of Science in Computer Engineering (BSCpE)  
+- **GitHub:** [@Alice20054](https://github.com/Alice20054)  
+- **Repository:** [Lottery-Picker-Schematic-Proteus](https://github.com/Alice20054/Lottery-Picker-Schematic-Proteus)
